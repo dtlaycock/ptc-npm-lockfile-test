@@ -1,5 +1,7 @@
 {
   "dependencies": {
     "is-number": "^7.0.0"
-  }
+  },
+  "name": "ptc-npm-lockfile-test",
+  "version": "1.0.0"
 }
